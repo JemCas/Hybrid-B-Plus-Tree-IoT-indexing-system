@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.DS_Store
+
+# C Build artifacts
+*.o
+*.dll
+*.exe
+
+# Environment
+.env
+venv/
+.venv/
