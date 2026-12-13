@@ -1,13 +1,5 @@
 # IoT Data Indexing Using Hybrid B+ Trees
 ### An Interactive Web-Based Indexing and Visualization System
-
-**Postgraduate Data Structures and Algorithms Project**  
-* **Student:** Joyce Mathews  
-* **Register Number:** 26MCY0021  
-* **Programme:** M.Tech Cybersecurity  
-* **Course:** Data Structures and Algorithms  
-* **Institution:** Vellore Institute of Technology (VIT)  
-
 ---
 
 ## 1. Project Overview & Problem Statement
@@ -168,14 +160,4 @@ python tests/test_backend_direct.py
 
 ---
 
-## 6. Viva Voce Defense Guide
 
-* **Why buffer capacity 4?**  
-  In an Order-4 tree, each node holds at most 3 keys. A buffer size of 4 guarantees that at least one full node's worth of keys is ready for sorting and insertion upon flush, triggering predictable right-leaning node allocations.
-* **Why COPY UP vs MOVE UP?**  
-  B+ Trees require all actual data to reside permanently in the leaf level for contiguous sequential scans. Therefore, leaf splits must COPY the divider to the parent while keeping it in the leaf. Internal nodes only direct branching, so their medians MOVE up without duplication.
-* **Asymptotic Complexities:**
-  * Buffer Append: $O(1)$
-  * Buffer Flush: $O(B \log B + B \log n)$
-  * Hybrid Point Search: $O(B + \log n) = O(\log n)$ (for constant $B = 4$)
-  * Range Query: $O(\log n + k)$ (where $k$ is number of retrieved keys)
